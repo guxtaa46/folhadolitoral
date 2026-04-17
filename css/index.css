@@ -1,0 +1,241 @@
+@import url("https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&family=Helvetica+Neue:wght@400;500;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f0f2f5;
+    font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    color: #1c1e21;
+    min-height: 100vh;
+}
+
+/* ===================== HEADER ===================== */
+header {
+    width: 100%;
+    background: #1877f2;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 56px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+header a {
+    text-decoration: none;
+}
+
+header h2 {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+header p {
+    color: rgba(255,255,255,0.85);
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    background: rgba(255,255,255,0.15);
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+header p:hover {
+    background: rgba(255,255,255,0.25);
+    color: #fff;
+}
+
+/* ===================== CONTAINER ===================== */
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* ===================== MAIN CONTENT ===================== */
+.clientes {
+    width: 100%;
+    padding: 20px 0 40px;
+}
+
+.clientes .container {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===================== SECTION HEADER ===================== */
+.clientes .header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff;
+    border: 1px solid #dddfe2;
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+    padding: 16px 20px;
+}
+
+.clientes .header i {
+    color: #1877f2;
+    font-size: 18px;
+}
+
+.clientes .header p {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    color: #1c1e21;
+}
+
+/* ===================== TABLE ===================== */
+.clientes table {
+    width: 100%;
+    text-align: left;
+    background: #fff;
+    border-collapse: collapse;
+    border: 1px solid #dddfe2;
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+}
+
+.clientes table th {
+    padding: 12px 16px;
+    background: #f7f8fa;
+    border-bottom: 2px solid #dddfe2;
+    color: #65676b;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.clientes table tr.user {
+    transition: background 0.15s;
+}
+
+.clientes table tr.user:hover {
+    background: #f0f2f5;
+}
+
+.clientes table tr.user td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e4e6eb;
+    color: #1c1e21;
+    font-size: 14px;
+    text-align: center;
+    vertical-align: middle;
+    word-break: break-all;
+}
+
+.clientes table tr.user td.status1 {
+    color: #fff;
+    font-weight: 700;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.clientes table tr.user td.status1::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #42b72a;
+    border-radius: 50%;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+td.status1 {
+    background: #42b72a;
+    border-radius: 4px;
+}
+
+.clientes table tr.user td button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #fa3e3e;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.2s;
+}
+
+.clientes table tr.user td button:hover {
+    background: #d32f2f;
+    box-shadow: 0 2px 8px rgba(211,47,47,0.3);
+}
+
+.clientes table tr.user td a {
+    text-decoration: none;
+}
+
+/* ===================== EMPTY STATE ===================== */
+.clientes table tr:last-child td {
+    border-bottom: none;
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+    width: 100%;
+    padding: 16px 0;
+    text-align: center;
+    border-top: 1px solid #dddfe2;
+    margin-top: 20px;
+}
+
+footer .container {
+    display: flex;
+    justify-content: center;
+}
+
+footer p {
+    margin: 0;
+    color: #65676b;
+    font-size: 13px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 12px;
+    }
+
+    header h2 {
+        font-size: 20px;
+    }
+
+    .clientes table th,
+    .clientes table tr.user td {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    .clientes table tr.user td button {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+}

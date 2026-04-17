@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    font-family: 'Inter', sans-serif;
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+header {
+    width: 100%;
+    padding: 14px 0;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+header a { text-decoration: none; color: #fff; }
+header h2 {
+    float: left;
+    margin: 0;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+header p {
+    float: right;
+    color: rgba(255,255,255,0.7);
+    margin: 0;
+    margin-top: 2px;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+header p:hover { color: #e74c3c; }
+.container {
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+    max-width: 1400px;
+}
+.cliente {
+    float: left;
+    width: 100%;
+    margin-top: 24px;
+    padding-bottom: 40px;
+}
+.cliente div.left {
+    float: left;
+    width: calc(50% - 10px);
+    padding-right: 10px;
+}
+.cliente div.left table {
+    float: left;
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    overflow: hidden;
+}
+.cliente div.left table tr {
+    border: 1px solid rgba(255,255,255,0.06);
+}
+.cliente div.left table tr td {
+    border: 1px solid rgba(255,255,255,0.06);
+    padding: 12px 0;
+    padding-left: 12px;
+    font-size: 14px;
+}
+.cliente div.left table tr td p {
+    float: left;
+    margin: 0;
+    margin-top: 2px;
+    margin-right: 10px;
+}
+.cliente div.left table tr td button {
+    padding: 7px 18px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+.cliente div.left table tr td button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(102,126,234,0.4);
+}
+.cliente div.left table tr.primary {
+    color: #fff;
+    border: 0px;
+}
+.cliente div.left table tr.primary td {
+    background: linear-gradient(135deg, #667eea, #764ba2) !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    padding: 18px 0 !important;
+    padding-left: 12px !important;
+    font-weight: 600;
+}
+.cliente div.right {
+    float: left;
+    width: calc(50% - 10px);
+    padding-right: 10px;
+}
+.cliente div.right h3 {
+    float: left;
+    margin: 0;
+    color: #fff;
+    font-weight: 600;
+}
+.cliente div.right .form {
+    float: left;
+    width: 100%;
+    padding: 10px 0px;
+}
+.cliente div.right .form input {
+    float: left;
+    height: 38px;
+    border: 1px solid rgba(255,255,255,0.15) !important;
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    width: calc(90% - 12px);
+    padding-left: 12px;
+    font-size: 14px;
+    outline: none;
+    border-radius: 8px 0 0 8px;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.3s;
+}
+.cliente div.right .form input:focus {
+    border-color: #667eea !important;
+    box-shadow: 0 0 0 3px rgba(102,126,234,0.25);
+}
+.cliente div.right .form input::placeholder {
+    color: rgba(255,255,255,0.3);
+}
+.cliente div.right .form button {
+    height: 40px;
+    border: none;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    width: calc(10% - 2px);
+    color: #fff;
+    cursor: pointer;
+    border-radius: 0 8px 8px 0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+.cliente div.right .form button:hover {
+    box-shadow: 0 4px 15px rgba(102,126,234,0.4);
+}
+footer {
+    float: left;
+    margin-top: 20px;
+    width: 100%;
+    padding: 15px 0;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+footer p { margin: 0; color: rgba(255,255,255,0.4); font-size: 13px; }
+footer p:nth-child(1) { float: left; }
+footer p:nth-child(2) { float: right; }

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página não encontrada | Painel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            font-family: Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .top {
+            text-align: center;
+            padding: 48px 20px 0;
+        }
+
+        .top h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1c1e21;
+            margin-bottom: 8px;
+        }
+
+        .top p {
+            font-size: 17px;
+            font-weight: 700;
+            color: #606770;
+            line-height: 1.4;
+        }
+
+
+        .thumb {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .thumb img {
+            width: 880px;
+            height: auto;
+            mix-blend-mode: multiply;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: row;
+            gap: 24px;
+            align-items: center;
+            padding: 0 20px 48px;
+        }
+
+        .links a {
+            font-size: 15px;
+            color: #1877f2;
+            text-decoration: none;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="top">
+        <h2>Desculpe, essa página não está disponível.</h2>
+        <p>O link que você seguiu pode estar quebrado ou a página pode ter sido removida.</p>
+    </div>
+    <div class="thumb">
+        <img src="../404.png" alt="Erro 404">
+    </div>
+    <div class="links">
+        <a href="javascript:history.back()">Voltar à página anterior</a>
+        <a href="index.php">Ir para o Início</a>
+    </div>
+</body>
+</html>
